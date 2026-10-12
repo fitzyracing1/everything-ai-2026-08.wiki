@@ -1,0 +1,2 @@
+- [Home](Home)
+- [Source](https://github.com/fitzyracing1/everything-ai-2026-08)
